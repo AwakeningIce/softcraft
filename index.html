@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOFTCRAFT — 项目聚合</title>
+  <meta name="description" content="四个独立打磨的 Android 项目聚合展示：Glaze、NSMH、FastDE、Heaven。">
+  <link rel="icon" type="image/webp" href="assets/images/brand-sky.webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="#top" class="brand" aria-label="返回顶部">
+      <img class="brand-mark" src="assets/images/brand-sky.webp" alt="" aria-hidden="true">
+    </a>
+
+    <nav class="nav" aria-label="主导航">
+      <a class="nav-link" href="#collection">Collection</a>
+      <a class="nav-link" href="#lineup">Projects</a>
+      <a class="nav-link" href="#principles">Principles</a>
+      <button class="nav-btn" id="themeBtn" type="button" title="切换深浅主题" aria-label="切换深浅主题">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <a class="nav-link nav-cta" id="topCta" href="#lineup">EXPLORE</a>
+      <button class="nav-btn nav-menu" id="menuBtn" type="button" aria-label="展开菜单" aria-expanded="false" aria-controls="mobileMenu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path class="menu-line menu-line-1" d="M4 7h16"/>
+          <path class="menu-line menu-line-2" d="M4 12h16"/>
+          <path class="menu-line menu-line-3" d="M4 17h16"/>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="menu-inner">
+      <a href="#collection">01 / Collection</a>
+      <a href="#lineup">02 / Projects</a>
+      <a href="#principles">03 / Principles</a>
+      <a href="#contact">04 / Contact</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero：滚动驱动展开动画 -->
+    <section class="hero" id="top">
+      <div class="hero-stage">
+        <h1 class="hero-word" id="heroWord" aria-label="SOFTCRAFT"></h1>
+        <p class="hero-tagline" id="heroTagline"></p>
+        <p class="hero-desc" id="heroDesc"></p>
+        <div class="btn-row" id="heroBtnRow">
+          <a class="btn btn-primary" href="#lineup">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+            EXPLORE PROJECTS
+          </a>
+          <a class="btn" id="heroRepo" href="#" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.1c-3.19.69-3.86-1.36-3.86-1.36-.52-1.33-1.27-1.69-1.27-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18A10.9 10.9 0 0 1 12 6.34c.97 0 1.95.13 2.86.39 2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.79.55A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            GITHUB
+          </a>
+          <button class="btn btn-icon" id="heroTheme" type="button" title="切换深浅主题" aria-label="切换深浅主题">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          </button>
+        </div>
+        <p class="hero-meta" id="heroMeta"></p>
+        <p class="hero-foot" id="heroFoot">Looking for the individual apps? <a href="#lineup">Pick a craft below</a>.</p>
+        <div class="scroll-hint" id="scrollHint" aria-hidden="true">
+          <span>SCROLL TO UNFOLD</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / Collection -->
+    <section class="section" id="collection" data-choreo>
+      <span class="draw-rule" aria-hidden="true"></span>
+      <span class="draw-tick draw-tick-l" aria-hidden="true"></span>
+      <span class="draw-tick draw-tick-r" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="hud-bar" data-draw-eyebrow>
+          <span><strong>01</strong><i class="slash">/</i>THE COLLECTION</span>
+          <span class="hud-meta">04 APPS · OPEN SOURCE</span>
+        </div>
+        <div class="section-head">
+          <h2 class="section-title reveal" style="--delay:.08s">Four apps. One craft.</h2>
+          <p class="section-lead reveal" style="--delay:.18s">从时间管理、习惯留痕，到每日取件与原生阅读。四个项目各自独立，却共享同一套玻璃材质、连续圆角与克制交互。</p>
+        </div>
+
+        <div class="icon-strip" id="iconStrip" data-reveal-group></div>
+
+        <div class="recommend">
+          <p class="recommend-note reveal">
+            <strong>Recommended:</strong>
+            <span class="recommend-name">NexioUI + SoftGlass</span> ——
+            四个项目共同的技术基座，本地玻璃渲染、连续圆角与统一组件规范，全部开源、可离线构建。
+            <a href="https://github.com/AwakeningIce" target="_blank" rel="noopener noreferrer">Learn more</a>
+          </p>
+          <div class="share-bar reveal" style="--delay:.08s">
+            <span class="share-label">Share</span>
+            <button class="share-btn" id="copyBtn" type="button" title="复制页面链接">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span id="copyLabel">Copy link</span>
+            </button>
+            <a class="share-btn" href="https://github.com/AwakeningIce" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.57.1.78-.25.78-.55v-2.1c-3.19.69-3.86-1.36-3.86-1.36-.52-1.33-1.27-1.69-1.27-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18A10.9 10.9 0 0 1 12 6.34c.97 0 1.95.13 2.86.39 2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.79.55A11.5 11.5 0 0 0 12 .5Z"/></svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Lineup -->
+    <section class="section" id="lineup" data-choreo>
+      <span class="draw-rule" aria-hidden="true"></span>
+      <span class="draw-tick draw-tick-l" aria-hidden="true"></span>
+      <span class="draw-tick draw-tick-r" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="hud-bar" data-draw-eyebrow>
+          <span><strong>02</strong><i class="slash">/</i>THE LINEUP</span>
+          <span class="hud-meta">FOUR ORIGINAL BUILDS</span>
+        </div>
+        <div class="section-head">
+          <h2 class="section-title reveal" style="--delay:.08s">Pick a craft to explore.</h2>
+          <p class="section-lead reveal" style="--delay:.18s">每个项目都保留独立官网与源码入口。官网链接发来后，只需更新 projects.js 中的 website 字段即可自动生效。</p>
+        </div>
+        <div class="lineup" id="lineupGrid" data-reveal-group></div>
+      </div>
+    </section>
+
+    <!-- 03 / Principles -->
+    <section class="section" id="principles" data-choreo>
+      <span class="draw-rule" aria-hidden="true"></span>
+      <span class="draw-tick draw-tick-l" aria-hidden="true"></span>
+      <span class="draw-tick draw-tick-r" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="hud-bar" data-draw-eyebrow>
+          <span><strong>03</strong><i class="slash">/</i>PRINCIPLES</span>
+          <span class="hud-meta">SIX RULES WE KEEP</span>
+        </div>
+        <div class="section-head">
+          <h2 class="section-title reveal" style="--delay:.08s">Built the hard way.</h2>
+          <p class="section-lead reveal" style="--delay:.18s">不追求「大而全」的框架堆叠，四个项目坚持同一组原则。</p>
+        </div>
+        <div class="principles" data-reveal-group>
+          <div class="principle reveal"><div class="num">01</div><h3>Local-first</h3><p>数据优先留在本机。不联账号、不上传、不悄悄收集，用户始终掌握自己的记录。</p></div>
+          <div class="principle reveal"><div class="num">02</div><h3>SoftGlass 材质</h3><p>柔光、液态、磨砂、无材质四档实时切换，统一连续圆角，通透但不牺牲可读性。</p></div>
+          <div class="principle reveal"><div class="num">03</div><h3>Native Compose</h3><p>以 Kotlin / Jetpack Compose 与 Compose Multiplatform 原生构建，拒绝套壳与跨平台妥协。</p></div>
+          <div class="principle reveal"><div class="num">04</div><h3>Performance as a feature</h3><p>零空转静止帧、R8 深度收缩、AOT 预编译。流畅与省电不是发布前才补的补丁。</p></div>
+          <div class="principle reveal"><div class="num">05</div><h3>Freedom of control</h3><p>主题、材质、布局、排序与入口均可自定义；能自己构建、自己签名、自己决定更新节奏。</p></div>
+          <div class="principle reveal"><div class="num">06</div><h3>Open source</h3><p>源码、计划文档与更新记录公开可查，允许阅读、fork 与在许可范围内继续改造。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-band" id="contact" data-choreo>
+      <span class="draw-rule" aria-hidden="true"></span>
+      <span class="draw-tick draw-tick-l" aria-hidden="true"></span>
+      <span class="draw-tick draw-tick-r" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="hud-bar hud-bar-center" data-draw-eyebrow>
+          <span><strong>04</strong><i class="slash">/</i>MORE CRAFTS</span>
+          <span class="hud-meta">STAY IN TOUCH</span>
+        </div>
+        <div class="cta-inner">
+          <h2 class="reveal" style="--delay:.08s">Build it with us.</h2>
+          <p class="reveal" style="--delay:.16s">新项目、官网与版本动态都会汇总到这里。先把样板搭好，再逐个接上正式入口。</p>
+          <a class="btn btn-primary reveal" style="--delay:.24s" id="ctaRepo" href="#" target="_blank" rel="noopener noreferrer">VIEW GITHUB PROFILE</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-summary">
+        <div class="footer-identity">
+          <img class="brand-mark" src="assets/images/brand-sky.webp" alt="" aria-hidden="true">
+          <a class="footer-author" id="footerAuthor" href="https://github.com/AwakeningIce" target="_blank" rel="noopener noreferrer">
+            <span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+        <p id="footerNote"></p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h4>Overview</h4><a href="#top">Home</a><a href="#collection">Collection</a><a href="#lineup">Projects</a><a href="#principles">Principles</a></div>
+        <div class="footer-col"><h4>Projects</h4><div id="footerProjects"></div></div>
+        <div class="footer-col"><h4>Resources</h4><a href="https://github.com/AwakeningIce" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://awakeningice.github.io/Glaze/" target="_blank" rel="noopener noreferrer">Glaze Pages</a><a href="#contact">Release Notes</a></div>
+        <div class="footer-col"><h4>Community</h4><a href="https://github.com/AwakeningIce" target="_blank" rel="noopener noreferrer">Source</a><a href="#contact">Issues</a><a href="#contact">Contact</a></div>
+      </div>
+      <div class="footer-bottom"><span id="footerCopy"></span><span>Free and open source</span></div>
+    </div>
+  </footer>
+
+  <!-- 详情抽屉 -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <button class="drawer-close" id="drawerClose" type="button" aria-label="关闭详情">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+    <div id="drawerContent"></div>
+  </aside>
+
+  <script src="projects.js"></script>
+  <script>
+    (function () {
+      const cfg = window.SITE_CONFIG || {};
+      const projects = window.PROJECTS || [];
+
+      const ICONS = {
+        glaze: `<svg viewBox="0 0 64 64" fill="none"><defs><linearGradient id="gA" x1="14" y1="14" x2="50" y2="50" gradientUnits="userSpaceOnUse"><stop stop-color="#25C9FF"/><stop offset=".5" stop-color="#3482FF"/><stop offset="1" stop-color="#725BFF"/></linearGradient></defs><path d="M39 18a16 16 0 1 0 9 29" stroke="url(#gA)" stroke-width="5" stroke-linecap="round"/><path d="M22 44v-6M30 44V31M38 44V22" stroke="url(#gA)" stroke-width="4.5" stroke-linecap="round"/></svg>`,
+        breath: `<svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="19" stroke="#76E0B8" stroke-width="2" opacity=".35"/><circle cx="32" cy="32" r="12" stroke="#76E0B8" stroke-width="2.6" opacity=".7"/><circle cx="32" cy="32" r="5" fill="#76E0B8"/><path d="M32 7v5M32 52v5M7 32h5M52 32h5" stroke="#76E0B8" stroke-width="2" stroke-linecap="round" opacity=".5"/></svg>`,
+        code: `<svg viewBox="0 0 64 64" fill="none"><rect x="13" y="13" width="16" height="16" rx="4" fill="#FFF3D6"/><rect x="35" y="13" width="16" height="16" rx="4" fill="#FFF3D6" opacity=".6"/><rect x="13" y="35" width="16" height="16" rx="4" fill="#FFF3D6" opacity=".8"/><path d="M36 36l-4 9h7l-3 8 9-12h-7l3-5z" fill="#FFF3D6"/></svg>`,
+        heaven: `<svg viewBox="0 0 64 64" fill="none"><path d="M14 18c7-3 13-2 18 2 5-4 11-5 18-2v29c-7-3-13-2-18 2-5-4-11-5-18-2V18Z" stroke="#E9E0FF" stroke-width="2.6" stroke-linejoin="round"/><path d="M32 20v29" stroke="#E9E0FF" stroke-width="2" opacity=".7"/><path d="M32 9l2.2 5.3L40 16l-5.8 1.7L32 23l-2.2-5.3L24 16l5.8-1.7L32 9Z" fill="#E9E0FF"/></svg>`
+      };
+
+      function iconHtml(p) {
+        if (p.iconFile) {
+          return `<div class="app-icon"><img src="${esc(p.iconFile)}" alt="${esc(p.name)} 图标" loading="lazy"></div>`;
+        }
+        const bg = `linear-gradient(145deg, ${p.accent2}, ${p.accent})`;
+        return `<div class="app-icon" style="background:${bg}">${ICONS[p.icon] || ICONS.glaze}</div>`;
+      }
+
+      function esc(s) {
+        return String(s == null ? "" : s).replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+      }
+
+      // 基础文案
+      document.title = (cfg.brand || "SOFTCRAFT") + " — 项目聚合";
+      const word = document.getElementById("heroWord");
+      (cfg.brand || "SOFTCRAFT").split("").forEach(ch => {
+        const slot = document.createElement("span");
+        slot.className = "letter-slot";
+        const letter = document.createElement("span");
+        letter.className = "letter";
+        letter.textContent = ch === " " ? "\u00A0" : ch;
+        slot.appendChild(letter);
+        word.appendChild(slot);
+      });
+      document.getElementById("heroTagline").textContent = cfg.tagline || "";
+      document.getElementById("heroDesc").textContent = cfg.description || "";
+      document.getElementById("heroMeta").textContent = cfg.metaLine || "";
+      document.getElementById("heroRepo").href = cfg.repoUrl || "#";
+      document.getElementById("ctaRepo").href = cfg.repoUrl || "#";
+      document.getElementById("footerNote").textContent = cfg.footerNote || "";
+      const footerAuthor = document.getElementById("footerAuthor");
+      footerAuthor.querySelector("span").textContent = cfg.author || "";
+      if (cfg.authorUrl || cfg.repoUrl) footerAuthor.href = cfg.authorUrl || cfg.repoUrl;
+      document.getElementById("footerCopy").textContent = "© " + (cfg.year || new Date().getFullYear()) + " " + (cfg.author || "");
+      if (cfg.repoUrl) document.getElementById("topCta").href = "#lineup";
+
+      // 图标条
+      document.getElementById("iconStrip").innerHTML = projects.map(p => `
+        <div class="icon-tile reveal" data-detail="${esc(p.id)}" role="button" tabindex="0" aria-label="查看 ${esc(p.name)} 详情">
+          ${iconHtml(p)}
+          <span>${esc(p.name)}</span>
+        </div>`).join("");
+
+      // 项目卡片
+      const arrow = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>`;
+      document.getElementById("lineupGrid").innerHTML = projects.map(p => {
+        const visual = p.screenshot
+          ? `<div class="card-visual has-image"><img src="${esc(p.screenshot)}" alt="${esc(p.name)} 预览"></div>`
+          : `<div class="card-visual" style="--c1:${esc(p.accent)}">
+               <div class="visual-orbit"></div><div class="visual-grid"></div>
+               <div class="visual-glass">${iconHtml(p)}<div class="visual-lines"><i></i><i></i><i></i></div></div>
+               <span class="visual-pill">${esc(p.platforms[0] || "ANDROID")}</span>
+             </div>`;
+        const lines = (p.displayLines || [p.name, ""]).map(l => `<span>${esc(l)}</span>`).join("");
+        const soonLabel = p.websiteLabel || "WEBSITE SOON";
+        const webBtn = p.website
+          ? `<a class="btn" href="${esc(p.website)}" target="_blank" rel="noopener noreferrer">VISIT WEBSITE ${arrow}</a>`
+          : `<button class="btn is-disabled" type="button" disabled title="${esc(soonLabel)}">${esc(soonLabel)}</button>`;
+        return `<article class="project-card reveal" data-id="${esc(p.id)}" style="--card-glow:${esc(p.accent)}22">
+          <div class="card-top"><span class="num">${esc(p.index)}</span><span>${esc(p.category)}</span><span class="card-badge">${esc(p.status)}</span></div>
+          ${visual}
+          <div class="card-body">
+            <div class="card-kind">${esc(p.category)}</div>
+            <h3 class="card-title">${lines}</h3>
+            <p class="card-short">${esc(p.short)}</p>
+            ${(p.tags || []).length ? `<div class="card-tags">${p.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
+            <div class="card-actions">
+              ${webBtn}
+              <button class="btn" type="button" data-detail="${esc(p.id)}">DETAILS</button>
+            </div>
+          </div>
+        </article>`;
+      }).join("");
+
+      document.getElementById("footerProjects").innerHTML = projects.map(p =>
+        p.website
+          ? `<a href="${esc(p.website)}" target="_blank" rel="noopener noreferrer">${esc(p.name)}</a>`
+          : `<span>${esc(p.name)}</span>`
+      ).join("");
+
+      // 卡片鼠标跟随光
+      document.querySelectorAll(".project-card").forEach(card => {
+        card.addEventListener("pointermove", e => {
+          const r = card.getBoundingClientRect();
+          card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+          card.style.setProperty("--my", (e.clientY - r.top) + "px");
+        });
+      });
+
+      // 详情抽屉
+      const drawer = document.getElementById("drawer");
+      const backdrop = document.getElementById("drawerBackdrop");
+      function openDetail(id) {
+        const p = projects.find(x => x.id === id);
+        if (!p) return;
+        const web = p.website
+          ? `<a class="btn btn-primary" href="${esc(p.website)}" target="_blank" rel="noopener noreferrer">VISIT WEBSITE ${arrow}</a>`
+          : `<button class="btn btn-primary is-disabled" type="button" disabled>${esc(p.websiteLabel || "WEBSITE SOON")}</button>`;
+        const src = p.source
+          ? `<a class="btn" href="${esc(p.source)}" target="_blank" rel="noopener noreferrer">SOURCE CODE</a>`
+          : "";
+        document.getElementById("drawerContent").innerHTML = `
+          <div class="eyebrow"><strong>${esc(p.index)}</strong> / ${esc(p.category)}</div>
+          ${iconHtml(p)}
+          <h2>${esc(p.name)}</h2>
+          <div class="mono" style="font-size:11px;letter-spacing:.12em;color:var(--accent-ink)">${esc(p.status)}</div>
+          <p class="desc">${esc(p.description)}</p>
+          ${(p.highlights || []).length ? `<h3>Highlights</h3><ul>${p.highlights.map(h => `<li>${esc(h)}</li>`).join("")}</ul>` : ""}
+          ${(p.platforms || []).length ? `<h3>Platforms</h3><div class="card-tags" style="margin-bottom:0">${p.platforms.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
+          <h3>Local Project</h3>
+          <div class="path">${esc(p.localPath)}</div>
+          <div class="drawer-actions">${web}${src}</div>`;
+        drawer.classList.add("open");
+        backdrop.classList.add("open");
+        drawer.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+      function closeDetail() {
+        drawer.classList.remove("open");
+        backdrop.classList.remove("open");
+        drawer.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      }
+      document.addEventListener("click", e => {
+        const t = e.target.closest("[data-detail]");
+        if (t) { openDetail(t.getAttribute("data-detail")); return; }
+        if (e.target.closest(".icon-tile")) return;
+      });
+      document.getElementById("drawerClose").addEventListener("click", closeDetail);
+      backdrop.addEventListener("click", closeDetail);
+      document.addEventListener("keydown", e => { if (e.key === "Escape") closeDetail(); });
+
+      // 主题切换
+      const root = document.documentElement;
+      const sun = `<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>`;
+      const moon = `<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>`;
+      function setTheme(t) {
+        root.setAttribute("data-theme", t);
+        document.getElementById("themeIcon").innerHTML = t === "dark" ? moon : sun;
+        try { localStorage.setItem("softcraft-theme", t); } catch (_) {}
+      }
+      let saved = null;
+      try { saved = localStorage.getItem("softcraft-theme"); } catch (_) {}
+      setTheme(saved || "dark");
+      ["themeBtn", "heroTheme"].forEach(id => document.getElementById(id).addEventListener("click", () => {
+        setTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
+      }));
+
+      // 复制页面链接
+      document.getElementById("copyBtn").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(location.href);
+          const btn = document.getElementById("copyBtn");
+          const label = document.getElementById("copyLabel");
+          btn.classList.add("copied");
+          label.textContent = "Copied";
+          setTimeout(() => { btn.classList.remove("copied"); label.textContent = "Copy link"; }, 1400);
+        } catch (_) {}
+      });
+
+      // 展开菜单（平滑展开 + 图标变形）
+      const menu = document.getElementById("mobileMenu");
+      const menuBtn = document.getElementById("menuBtn");
+      function setMenu(open) {
+        menu.classList.toggle("open", open);
+        menuBtn.classList.toggle("open", open);
+        menuBtn.setAttribute("aria-expanded", String(open));
+        menuBtn.setAttribute("aria-label", open ? "收起菜单" : "展开菜单");
+        menu.setAttribute("aria-hidden", String(!open));
+      }
+      menuBtn.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+      menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+      document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+      document.addEventListener("click", e => {
+        if (menu.classList.contains("open") && !e.target.closest("#mobileMenu, #menuBtn")) setMenu(false);
+      });
+
+      // 首屏滚动展开动画（参考 getartcraft.com：单字母 → 完整站名 → 副标题与按钮依次浮现）
+      const hero = document.getElementById("top");
+      const letters = Array.from(word.querySelectorAll(".letter"));
+      const slots = Array.from(word.querySelectorAll(".letter-slot"));
+      const tagline = document.getElementById("heroTagline");
+      const desc = document.getElementById("heroDesc");
+      const btnRow = document.getElementById("heroBtnRow");
+      const meta = document.getElementById("heroMeta");
+      const foot = document.getElementById("heroFoot");
+      const hint = document.getElementById("scrollHint");
+      const progress = document.getElementById("progress");
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let offsets = [];
+
+      function measureLetters() {
+        const r = word.getBoundingClientRect();
+        const center = r.left + r.width / 2;
+        offsets = slots.map(s => {
+          const b = s.getBoundingClientRect();
+          return b.left + b.width / 2 - center;
+        });
+      }
+      const clamp01 = x => Math.max(0, Math.min(1, x));
+      const easeOut = t => 1 - Math.pow(1 - t, 3);
+
+      function updateScroll() {
+        const docH = document.documentElement.scrollHeight - innerHeight;
+        progress.style.width = (docH > 0 ? (scrollY / docH) * 100 : 0) + "%";
+
+        const travel = Math.max(1, hero.offsetHeight - innerHeight);
+        const p = reducedMotion ? 1 : clamp01(scrollY / travel);
+        const unfold = easeOut(clamp01(p / 0.38));
+        const rise = easeOut(clamp01((p - 0.28) / 0.34));
+        const reveal = easeOut(clamp01((p - 0.50) / 0.30));
+        const tail = easeOut(clamp01((p - 0.70) / 0.26));
+        const n = letters.length;
+
+        letters.forEach((el, i) => {
+          const dx = offsets[i] || 0;
+          const lp = easeOut(clamp01((unfold * (n * 0.6 + 1) - i * 0.6) / 1.8));
+          const x = -dx * (1 - lp);
+          const scale = 0.86 + 0.14 * lp;
+          el.style.transform = `translateX(${x.toFixed(1)}px) scale(${scale.toFixed(3)})`;
+          el.style.opacity = i === 0 ? "1" : clamp01((unfold * 1.7 - i * 0.15) / 0.28).toFixed(3);
+        });
+
+        word.style.transform = `translateY(${(-10 * rise).toFixed(2)}vh)`;
+        tagline.style.opacity = rise.toFixed(3);
+        tagline.style.transform = `translateY(${((1 - rise) * 22).toFixed(1)}px)`;
+        desc.style.opacity = reveal.toFixed(3);
+        desc.style.transform = `translateY(${((1 - reveal) * 22).toFixed(1)}px)`;
+        btnRow.style.opacity = reveal.toFixed(3);
+        btnRow.style.transform = `translateY(${((1 - reveal) * 18).toFixed(1)}px)`;
+        meta.style.opacity = tail.toFixed(3);
+        foot.style.opacity = tail.toFixed(3);
+        hint.style.opacity = clamp01(1 - p / 0.12).toFixed(3);
+      }
+
+      let ticking = false;
+      function queueScroll() {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(() => { updateScroll(); ticking = false; });
+        }
+      }
+      window.addEventListener("scroll", queueScroll, { passive: true });
+      window.addEventListener("resize", () => { measureLetters(); queueScroll(); });
+      measureLetters();
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(() => { measureLetters(); queueScroll(); });
+      }
+      queueScroll();
+
+      // 参考 getartcraft.com 的编排入场：分错峰延迟 + 85% 视口触发 + 模糊淡入
+      document.querySelectorAll("[data-reveal-group]").forEach(group => {
+        const gr = group.getBoundingClientRect();
+        const items = Array.from(group.querySelectorAll(".reveal"));
+        const stacked = items.length > 1 && Math.abs(gr.width - items[0].getBoundingClientRect().width) < 40;
+        items.forEach((el, idx) => {
+          const r = el.getBoundingClientRect();
+          const bias = stacked
+            ? idx * 0.06
+            : (gr.width > 0 ? ((r.left - gr.left) / gr.width) * 0.18 : 0);
+          el.style.setProperty("--delay", bias.toFixed(3) + "s");
+        });
+      });
+
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(en => {
+          if (en.isIntersecting) {
+            en.target.classList.add("in");
+            io.unobserve(en.target);
+          }
+        });
+      }, { rootMargin: "0px 0px -15% 0px", threshold: 0 });
+      document.querySelectorAll(".reveal, [data-choreo]").forEach(el => io.observe(el));
+    })();
+  </script>
+</body>
+</html>

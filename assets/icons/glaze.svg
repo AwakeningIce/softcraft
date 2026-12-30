@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" fill="none">
+  <defs>
+    <linearGradient id="glazeCanvas" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F2F7FF"/>
+    </linearGradient>
+    <linearGradient id="glazeArcGrad" x1="28" y1="28" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#25C9FF"/>
+      <stop offset="0.5" stop-color="#3482FF"/>
+      <stop offset="1" stop-color="#725BFF"/>
+    </linearGradient>
+    <linearGradient id="glazeBar1" x1="40.8" y1="56" x2="40.8" y2="65" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5CE1FF"/>
+      <stop offset="1" stop-color="#38B6FF"/>
+    </linearGradient>
+    <linearGradient id="glazeBar2" x1="50" y1="46" x2="50" y2="65" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#33B8FF"/>
+      <stop offset="1" stop-color="#3482FF"/>
+    </linearGradient>
+    <linearGradient id="glazeBar3" x1="59.2" y1="36" x2="59.2" y2="65" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3482FF"/>
+      <stop offset="1" stop-color="#6F5BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" rx="26" fill="url(#glazeCanvas)"/>
+  <g transform="translate(54 54) scale(1.42) translate(-54 -54)">
+    <path d="M 63.84,31.89 A 24.2,24.2 0 1,0 77.48,59.85 C 78.5,56.2 77.4,53.5 73.2,53.5 L 70.2,53.5" fill="none" stroke="url(#glazeArcGrad)" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M40.8,64.2 L40.8,57.2" stroke="url(#glazeBar1)" stroke-width="6.2" stroke-opacity="0.78" stroke-linecap="round"/>
+    <path d="M50.0,64.2 L50.0,47.8" stroke="url(#glazeBar2)" stroke-width="6.2" stroke-opacity="0.92" stroke-linecap="round"/>
+    <path d="M59.2,64.2 L59.2,37.8" stroke="url(#glazeBar3)" stroke-width="6.4" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" fill="none">
+  <defs>
+    <radialGradient id="hShadow" cx="54" cy="61" r="29" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EC4899" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hWingL" x1="30" y1="38" x2="42" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F9A8D4" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="hWingR" x1="78" y1="38" x2="66" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F9A8D4" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="hPageL" x1="37" y1="35" x2="44" y2="73" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F472B6"/>
+      <stop offset="0.52" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#DB2777"/>
+    </linearGradient>
+    <linearGradient id="hPageR" x1="71" y1="35" x2="64" y2="73" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F472B6"/>
+      <stop offset="0.52" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#DB2777"/>
+    </linearGradient>
+    <linearGradient id="hBridge" x1="41" y1="52" x2="67" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F9A8D4"/>
+      <stop offset="0.5" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#DB2777"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" rx="26" fill="#FFFFFF"/>
+  <g transform="translate(54 54) scale(1.62) translate(-54 -54)">
+    <path d="M24,35h60v54h-60z" fill="url(#hShadow)"/>
+    <path d="M30,44 C30,40.5 32.5,38 35.8,38.4 C38.8,38.8 40.2,41.2 40.4,44.4 C40.8,51.2 41.2,57.5 41.8,63.2 C42.1,66.2 40.2,69 37.3,69.2 C34.1,69.4 31.6,67.1 31.2,63.8 C30.4,57.2 30,50.5 30,44 Z" fill="url(#hWingL)"/>
+    <path d="M78,44 C78,40.5 75.5,38 72.2,38.4 C69.2,38.8 67.8,41.2 67.6,44.4 C67.2,51.2 66.8,57.5 66.2,63.2 C65.9,66.2 67.8,69 70.7,69.2 C73.9,69.4 76.4,67.1 76.8,63.8 C77.6,57.2 78,50.5 78,44 Z" fill="url(#hWingR)"/>
+    <path d="M37.5,38.2 C37.5,36.2 39.2,35 41.2,35.4 C43.2,35.8 44.3,37.4 44.2,39.4 C43.7,47.5 43.7,57.8 44.3,68.6 C44.4,70.7 42.9,72.4 40.9,72.5 C38.8,72.6 37.3,71.0 37.2,68.9 C36.6,58.2 36.8,47.8 37.5,38.2 Z" fill="url(#hPageL)"/>
+    <path d="M70.5,38.2 C70.5,36.2 68.8,35 66.8,35.4 C64.8,35.8 63.7,37.4 63.8,39.4 C64.3,47.5 64.3,57.8 63.7,68.6 C63.6,70.7 65.1,72.4 67.1,72.5 C69.2,72.6 70.7,71.0 70.8,68.9 C71.4,58.2 71.2,47.8 70.5,38.2 Z" fill="url(#hPageR)"/>
+    <path d="M41.8,55.2 C48.2,51.2 59.8,51.2 66.2,55.2 C67.2,55.8 67.3,57.2 66.4,58.2 C65.7,58.9 64.6,59.0 63.7,58.5 C58.6,55.3 49.4,55.3 44.3,58.5 C43.4,59.0 42.3,58.9 41.6,58.2 C40.7,57.2 40.8,55.8 41.8,55.2 Z" fill="url(#hBridge)"/>
+  </g>
+</svg>
