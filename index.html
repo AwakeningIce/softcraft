@@ -327,8 +327,6 @@
           <p class="desc">${esc(p.description)}</p>
           ${(p.highlights || []).length ? `<h3>Highlights</h3><ul>${p.highlights.map(h => `<li>${esc(h)}</li>`).join("")}</ul>` : ""}
           ${(p.platforms || []).length ? `<h3>Platforms</h3><div class="card-tags" style="margin-bottom:0">${p.platforms.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
-          <h3>Local Project</h3>
-          <div class="path">${esc(p.localPath)}</div>
           <div class="drawer-actions">${web}${src}</div>`;
         drawer.classList.add("open");
         backdrop.classList.add("open");

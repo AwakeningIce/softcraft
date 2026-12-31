@@ -987,14 +987,6 @@ section[data-choreo] { border-top: 0; padding-top: var(--header-h); position: re
   color: var(--faint);
 }
 .drawer ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; line-height: 1.9; }
-.drawer .path {
-  padding: 12px 14px;
-  border: 1px solid var(--line);
-  font-family: var(--font-mono);
-  font-size: 11px;
-  color: var(--muted);
-  word-break: break-all;
-}
 .drawer-actions { display: flex; gap: 8px; margin-top: 28px; }
 .drawer-actions .btn { flex: 1; }
 
